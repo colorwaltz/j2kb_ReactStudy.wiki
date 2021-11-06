@@ -17,8 +17,8 @@ Component는 HTML을 반환하는 함수로 jsx(js와 html의 조합)를 통해 
     (4) 컴포넌트를 export 해준다. export default 컴포넌트명;
     (5) 만든 컴포넌트를 사용할 파일에 임포트 해준다. import 컴포넌트명 from "파일경로";
     (6) 사용할때는 태그처럼 사용한다. <컴포넌트명/> 
-    ```javascript
-import React from "react";
+```javascript
+import React from "react";    
 
 function Cat() {
   return <h3>I love Cat</h3>;
@@ -26,3 +26,5 @@ function Cat() {
 
 export default Cat;
 ```
+** 리액트는 한번에 하나의 컴포넌트만 렌더링 가능하기 때문에 병렬적으로 나열 불가. 
+  하나의 컴포넌트 안에 다른 컴포넌트들을 삽입시키는 방식으로 사용 **
