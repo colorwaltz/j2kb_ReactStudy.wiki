@@ -9,7 +9,7 @@
     git push origin master 
 
 ### 2. Component
-Component는 HTML을 반환하는 함수로 jsx(js와 html의 조합)를 통해 만들 수 있다. 
+Component는 HTML을 반환하는 함수로 jsx(js와 html의 조합)를 통해 만들 수 있다.  
 **:star:컴포넌트는 한 번 생성하면 반복 사용이 가능하기때문에 매우 유용하다. **
 #### Component 생성 방법
     (1) 컴포넌트를 생성할 새로운 js 파일을 만든다. 
