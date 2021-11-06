@@ -1,14 +1,30 @@
-### (1) 리액트 Set Up
-#### 1. 리액트 프로젝트 생성
+### 1. 리액트 Set Up
+#### (1) 리액트 프로젝트 생성
     npx create-react-app 프로젝트명
     npm start  // 리액트 앱 실행시켜주는 명령어
-#### 2. 깃과 프로젝트 연동   
+#### (2) 깃과 프로젝트 연동   
     git remote add origin 깃레퍼지토리주소
     git add.
     git commit -m "메세지"
     git push origin master 
 
-<details><summary>CLICK ME</summary>
+### 2. Component
+Component는 HTML을 반환하는 함수로 jsx(js와 html의 조합)를 통해 만들 수 있다. 
+#### Component 생성 방법
+    (1) 컴포넌트를 생성할 새로운 js 파일을 만든다. 
+    (2) 파일의 상단에 다음 코드를 임포트 해준다. import React from 'react'; 
+    (3) 컴포넌트 함수 작성해준다. 컴포넌트명은 항상 대문자로 시작해야한다. 리턴 값에 화면에 띄우고 싶은 html을 담아준다.
+    (4) 컴포넌트를 export 해준다. export default 컴포넌트명;
+    (5) 만든 컴포넌트를 사용할 파일에 임포트 해준다. import 컴포넌트명 from "파일경로";
+    (6) 사용할때는 태그처럼 사용한다. <컴포넌트명/> 
+<details><summary>CODE</summary>
+```javascript
+import React from "react";
 
+function Cat() {
+  return <h3>I love Cat</h3>;
+}
+
+export default Cat;
 </details>   
     
