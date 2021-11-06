@@ -115,7 +115,7 @@ Food.propTypes = {
     render 메서드의 return 안에 화면에 띄워줄 html을 작성한다.  
 #### (2) setState
     state값이 바뀔 때마다 render 메서드를 실행 시켜주기 위해 setState를 이용한다.  
-    :star:setState를 호출하면 react는 새로운 state와 함께 render 메서드를 호출한다. 
+    setState를 호출하면 react는 새로운 state와 함께 render 메서드를 호출한다. 
 ```javascript
 import React from "react";
 import PropTypes from "prop-types";
