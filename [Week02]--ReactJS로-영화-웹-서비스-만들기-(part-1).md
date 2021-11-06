@@ -111,10 +111,10 @@ Food.propTypes = {
 ### 4. state 
 컴포넌트는 동적 데이터를 state안에 보관한다.  
 #### (1) render 메소드
-    컴포넌트는 React.Component를 상속 받는데 이 클래스 안에 **render 메서드**가 존재한다.   
+    컴포넌트는 React.Component를 상속 받는데 이 클래스 안에 render 메서드가 존재한다.   
     render 메서드의 return 안에 화면에 띄워줄 html을 작성한다.  
 #### (2) setState
-    state값이 바뀔 때마다 render 메서드를 실행 시켜주기 위해 **setState**를 이용한다.  
+    state값이 바뀔 때마다 render 메서드를 실행 시켜주기 위해 setState를 이용한다.  
     :star:setState를 호출하면 react는 새로운 state와 함께 render 메서드를 호출한다. 
 ```javascript
 import React from "react";
