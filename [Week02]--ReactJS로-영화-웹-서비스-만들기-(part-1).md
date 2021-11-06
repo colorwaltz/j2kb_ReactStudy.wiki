@@ -81,7 +81,7 @@ user.map(function(user) {
 - 하는 일  
     내가 전달 받은 props가 내가 원하는 props인지 확인해주는 역할을 한다. 
 - 사용법  
-    (ㄱ) 사용하려면 당연히 임포트 필요. import PropTypes from "prop-types"
+    (ㄱ) 사용하려면 당연히 임포트 필요. import PropTypes from "prop-types"  
     (ㄴ) 컴포넌트명.PropTyes={ 확인하고자 하는 props들 }
 ```javascript
 import React from "react";
@@ -107,3 +107,33 @@ Food.propTypes = {
 .
 .
 ```
+
+### 4. state 
+컴포넌트는 동적 데이터를 state안에 보관한다.
+컴포넌트는 React.Component를 상속 받는데 이 클래스 안에 render 메소드가 존재한다. 
+render 메소드의 return 안에 화면에 띄워줄 html을 작성한다.  
+state값이 바뀔 때마다 render 메소드를 실행 시켜주기 위해 setState를 이용한다. 
+:star:setState를 호출할 때마다 react는 새로운 state와 함께 render 메소드를 호출한다. 
+```javascript
+import React from "react";
+import PropTypes from "prop-types";
+class App extends React.Component {
+  state = {
+    count: 0
+  };
+  add = () => {
+    this.setState(current => ({ count: current.count + 1 })); 
+  };
+  minus = () => {
+    this.setState(current => ({ count: current.count - 1 }));
+  };
+  render() {
+    return (
+      <div>
+        <h1>The number is: {this.state.count}</h1>
+        <button onClick={this.add}>Add</button>
+        <button onClick={this.minus}>Minus</button>
+      </div>
+    );
+  }
+}
