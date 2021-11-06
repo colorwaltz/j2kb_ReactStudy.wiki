@@ -153,3 +153,27 @@ class App extends React.Component {
     - componentWillUnmount()
 ![컴포넌트 생명주기](https://miro.medium.com/max/1400/1*hSO--5BPT1K_YK6VqRy4vg.png)
 
+```javascript
+import React from "react";
+
+class App extends React.Component{
+  state = {
+    isLoading: true,
+    movies:[]
+  };
+  componentDidMount(){
+    setTimeout(()=>{
+      this.setState({isLoading:false})
+    },6000);
+  }
+  render(){
+    const {isLoading} = this.state;
+    return (
+      <div>
+        {isLoading ? "Loading..." : "We are ready"}
+      </div>
+    )
+  }
+}
+
+export default App;
