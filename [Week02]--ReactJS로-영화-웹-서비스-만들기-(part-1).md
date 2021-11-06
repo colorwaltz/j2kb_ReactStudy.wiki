@@ -76,11 +76,11 @@ user.map(function(user) {
 .
 ```
 #### (3) prop types
-설치법
+설치법  
     npm i prop-types
-하는 일
+하는 일  
     내가 전달 받은 props가 내가 원하는 props인지 확인해주는 역할을 한다. 
-사용법
+사용법  
     (ㄱ) 사용하려면 당연히 임포트 필요. import PropTypes from "prop-types"
     (ㄴ) 컴포넌트명.PropTyes={ 확인하고자 하는 props들 }
 ```javascript
