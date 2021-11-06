@@ -146,3 +146,10 @@ class App extends React.Component {
     - constructor()
     - render()
     - componentDidMount()
+#### (2) Update
+    - render()
+    - componentDidUpdate()
+#### (3) Unmount (소멸)
+    - componentWillUnmount()
+![컴포넌트 생명주기](https://miro.medium.com/max/1400/1*hSO--5BPT1K_YK6VqRy4vg.png)
+
