@@ -76,7 +76,7 @@ user.map(function(user) {
 .
 ```
 #### (3) prop types
-설치법  
+    설치법  
     npm i prop-types
 하는 일  
     내가 전달 받은 props가 내가 원하는 props인지 확인해주는 역할을 한다. 
