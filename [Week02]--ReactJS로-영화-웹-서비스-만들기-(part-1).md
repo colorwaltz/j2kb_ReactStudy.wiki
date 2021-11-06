@@ -10,6 +10,7 @@
 
 ### 2. Component
 Component는 HTML을 반환하는 함수로 jsx(js와 html의 조합)를 통해 만들 수 있다. 
+** 컴포넌트는 한 번 생성하면 반복 사용이 가능하기때문에 매우 유용하다. **
 #### Component 생성 방법
     (1) 컴포넌트를 생성할 새로운 js 파일을 만든다. 
     (2) 파일의 상단에 다음 코드를 임포트 해준다. import React from 'react'; 
@@ -26,5 +27,25 @@ function Cat() {
 
 export default Cat;
 ```
-** 리액트는 한번에 하나의 컴포넌트만 렌더링 가능하기 때문에 병렬적으로 나열 불가. 
-  하나의 컴포넌트 안에 다른 컴포넌트들을 삽입시키는 방식으로 사용 **
+리액트는 한번에 하나의 컴포넌트만 렌더링 가능하기 때문에 병렬적으로 나열 불가. 
+  하나의 컴포넌트 안에 다른 컴포넌트들을 삽입시키는 방식으로 사용 
+
+### 3. props
+부모 컴포넌트가 자식 컴포넌트로 전달해주는 데이터가 object 형태로 담겨있다.
+  
+```javascript
+import React from 'react';
+
+function Cat({name}) {         // 2. props를 전달 받아서 
+  return (<h1>My love {name}</h1>)    // 3. 사용
+}
+
+function App() {
+  return (
+    <div>
+	<Cat name="Navi"/>    // 1. 자식 컴포넌트로 전달할 데이터를 컴포넌트 안에 작성 
+    </div>
+  )
+}
+
+
