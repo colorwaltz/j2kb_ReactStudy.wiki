@@ -48,7 +48,7 @@ function App() {
     </div>
   )
 }
-
+```
 #### (2) map 함수
 map 함수를 이용하면 웹사이트에 동적으로 데이터를 추가할 수 있다.  
 map 함수는 배열의 모든 값에 function을 실행한 다음, 그 반환값으로 새로운 배열을 만들어주는 함수이다.
@@ -62,11 +62,12 @@ user.map(function(user) {
 
 // 결과 : ['Hi A', 'Hi B', 'Hi C']
 ```
+배열에 담겨있는 아이템 수 만큼 map함수가 실행된다. 컴포넌트가 아이템 수 만큼 만들어진다. 
 ```javascript
 .
 .
 .
-// 배열에 담겨있는 아이템 수 만큼 map함수가 실행된다. 컴포넌트가 아이템 수 만큼 만들어진다. 
+
 {foodILike.map(dish => ( //각 아이템의 이름을 dish라고 정함 
         <Food name={dish.name} picture={dish.image} />))   //props로 각 아이템의 값을 전달 
 }
