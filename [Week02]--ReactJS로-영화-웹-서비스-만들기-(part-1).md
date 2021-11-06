@@ -139,7 +139,7 @@ class App extends React.Component {
     );
   }
 }
-
+```
 ### 5. Component Life Cycle
 모든 컴포넌트는 여러 종류의 생명주기 메서드를 가진다. 자주 사용하는 메서드들만 정리
 (1) Mount (생성)
