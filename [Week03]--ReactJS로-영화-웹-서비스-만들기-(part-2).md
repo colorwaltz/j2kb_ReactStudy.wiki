@@ -9,8 +9,8 @@
     (2) 데이터 요청할때 get 사용.   
         axios.get("데이터 요청할 URL주소")
 #### 비동기 구문(async/await)
-''' javascript
+```javascript
 async function 함수명(){
     await 비동기메서드명();
 }
-````
+```
